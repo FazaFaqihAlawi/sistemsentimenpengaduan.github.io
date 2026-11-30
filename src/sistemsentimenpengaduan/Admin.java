@@ -22,8 +22,6 @@ public class Admin {
     }
 
     public boolean login(String email, String password) {
-        // Verifikasi hash harus dilakukan melalui mekanisme
-        // autentikasi yang terhubung dengan penyimpanan akun.
         return this.email.equals(email)
                 && password != null
                 && !password.trim().isEmpty();
