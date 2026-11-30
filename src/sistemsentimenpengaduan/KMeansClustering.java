@@ -18,6 +18,7 @@ public class KMeansClustering {
     private int maxIterasi;
     private List<double[]> centroid;
 
+    // Konstruktor 
     public KMeansClustering(int jumlahCluster, int maxIterasi) {
         this.jumlahCluster = jumlahCluster;
         this.maxIterasi = maxIterasi;
