@@ -28,7 +28,7 @@ public class Admin {
     }
 
     public void logout() {
-        System.out.println("Admin telah logout.");
+        System.out.println("Admin sudah logout.");
     }
 
     public void kelolaPengaduan() {
