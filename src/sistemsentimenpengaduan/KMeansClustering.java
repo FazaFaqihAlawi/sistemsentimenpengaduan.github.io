@@ -11,7 +11,7 @@ import java.util.Random;
 
 /**
  *
- * @author Harata13
+ * @author Harata13, rizky, chandra
  */
 public class KMeansClustering {
     private int jumlahCluster;
